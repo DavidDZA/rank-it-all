@@ -1,6 +1,6 @@
 # Feuille de route — ce qui reste à faire
 
-> État au 16/11/2026. Comment l'appli marche aujourd'hui : [ARCHITECTURE.md](ARCHITECTURE.md).
+> État au 27/11/2026. Comment l'appli marche aujourd'hui : [ARCHITECTURE.md](ARCHITECTURE.md).
 > Fait : comptes et synchro, amis et « À deux », catégorie Animes, seuils français / vieux films, classement à
 > la main, refonte (fiches à part, chargement découpé, types Supabase, tests de bout en bout) ; puis (01-02/11)
 > renommage en **Rank It All** (base locale migrée, ancienne adresse redirigée), filtre « dispo sur mes
@@ -39,8 +39,10 @@
 > dur renforcé (ARCHITECTURE § 2.2), et captures + bannières du Play Store refaites dans les 6 langues avec les
 > nouveaux boutons.
 >
-> **Reprendre ici** (noté le 16/11) — test fermé en cours depuis le 11/11 (12 testeurs inscrits le 12/11) :
-> 14 jours écoulés vers le 26/11 (§ 2 étapes 5-6), puis demander la production.
+> **Reprendre ici** (noté le 27/11) — test fermé terminé (12 testeurs inscrits le 12/11, 14 jours écoulés) ;
+> **accès à la production demandé le 27/11** dans la Play Console (questionnaire en 3 étapes rempli). En attente
+> de la réponse de Google (quelques jours). Ensuite : créer la version de production (§ 2), puis lancement
+> ([PROMOTION.md](PROMOTION.md), « Semaine de lancement » : demander une note aux testeurs dès la sortie).
 >
 > **Play Store** : captures, bannières et descriptions (rubrique « 🎯 ») remplacées dans la Play Console par
 > l'utilisateur le 16/11 au soir, dans les 6 langues.
