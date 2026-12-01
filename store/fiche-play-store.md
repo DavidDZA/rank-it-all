@@ -293,7 +293,30 @@ Catálogo e pôsteres: TMDB. Disponibilidade em streaming: JustWatch.
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 ```
 
-### Notes de version (toutes langues, pour la prochaine version du test fermé ou de la production)
+### Notes de version de la première version de production (01/12/2026, version 3 / 1.0.2)
+
+```
+<en-US>
+First public release! Swipe, rank with duels and compare your movies, TV shows and anime with friends. Thanks to all testers 🙏
+</en-US>
+<es-ES>
+¡Primera versión pública! Desliza, clasifica con duelos y compara tus películas, series y animes con tus amigos. ¡Gracias a los testers! 🙏
+</es-ES>
+<de-DE>
+Erste öffentliche Version! Swipe, ranke per Duell und vergleiche deine Filme, Serien und Animes mit Freunden. Danke an alle Tester 🙏
+</de-DE>
+<it-IT>
+Prima versione pubblica! Swipa, classifica con i duelli e confronta film, serie e anime con gli amici. Grazie a tutti i tester 🙏
+</it-IT>
+<pt-BR>
+Primeira versão pública! Deslize, classifique com duelos e compare filmes, séries e animes com amigos. Obrigado a todos os testadores 🙏
+</pt-BR>
+<fr-FR>
+Première version publique ! Swipe, classe par duels et compare tes films, séries et animes avec tes amis. Merci aux testeurs 🙏
+</fr-FR>
+```
+
+### Notes de version (toutes langues, écrites le 14/11 pour le test fermé ; plus à utiliser telles quelles)
 
 ```
 <en-US>

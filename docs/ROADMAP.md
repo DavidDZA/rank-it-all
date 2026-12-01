@@ -1,6 +1,6 @@
 # Feuille de route — ce qui reste à faire
 
-> État au 27/11/2026. Comment l'appli marche aujourd'hui : [ARCHITECTURE.md](ARCHITECTURE.md).
+> État au 01/12/2026. Comment l'appli marche aujourd'hui : [ARCHITECTURE.md](ARCHITECTURE.md).
 > Fait : comptes et synchro, amis et « À deux », catégorie Animes, seuils français / vieux films, classement à
 > la main, refonte (fiches à part, chargement découpé, types Supabase, tests de bout en bout) ; puis (01-02/11)
 > renommage en **Rank It All** (base locale migrée, ancienne adresse redirigée), filtre « dispo sur mes
@@ -39,10 +39,13 @@
 > dur renforcé (ARCHITECTURE § 2.2), et captures + bannières du Play Store refaites dans les 6 langues avec les
 > nouveaux boutons.
 >
-> **Reprendre ici** (noté le 27/11) — test fermé terminé (12 testeurs inscrits le 12/11, 14 jours écoulés) ;
-> **accès à la production demandé le 27/11** dans la Play Console (questionnaire en 3 étapes rempli). En attente
-> de la réponse de Google (quelques jours). Ensuite : créer la version de production (§ 2), puis lancement
-> ([PROMOTION.md](PROMOTION.md), « Semaine de lancement » : demander une note aux testeurs dès la sortie).
+> **Reprendre ici** (noté le 01/12) — test fermé terminé (12 testeurs inscrits le 12/11, 14 jours écoulés) ;
+> accès à la production demandé le 27/11, **accordé par Google** ; **version de production 3 (1.0.2) envoyée pour
+> examen le 01/12** (même version que le test fermé, prise dans la bibliothèque : pas de nouvel AAB ; notes de
+> version dans `store/fiche-play-store.md`). En attente de l'examen (quelques heures à quelques jours). Ensuite :
+> vérifier que l'appli est publiée (si la publication gérée est activée, cliquer sur « Publier »), puis lancement
+> ([PROMOTION.md](PROMOTION.md), « Semaine de lancement » : demander une note aux testeurs dès la sortie ;
+> « Mon année en films » à sortir en décembre si possible).
 >
 > **Play Store** : captures, bannières et descriptions (rubrique « 🎯 ») remplacées dans la Play Console par
 > l'utilisateur le 16/11 au soir, dans les 6 langues.
@@ -76,7 +79,8 @@ Reste à faire :
 1. ~~Dépôt `DavidDZA.github.io`, secrets `ANDROID_KEYSTORE_*`, fiche du Store, compte Play Console, appli créée,
    test interne, empreinte de la clé Google dans `assetlinks.json`~~ — fait (08/11, version 2 : la version 1
    plantait au démarrage, voir ARCHITECTURE § 2.1).
-2. Test fermé (12 testeurs, 14 jours), puis production (§ 3). La traduction ne bloque pas : les fiches dans
+2. ~~Test fermé (12 testeurs, 14 jours), puis production (§ 3)~~ — accès à la production accordé, version 3
+   (1.0.2) envoyée pour examen en production le 01/12. La traduction ne bloque pas : les fiches dans
    d'autres langues s'ajoutent dans la Play Console sans nouvelle version.
 
 **Reprise (état au 08/11/2026 au soir)** — fait dans la Play Console : appli créée, version 2 en test interne,
